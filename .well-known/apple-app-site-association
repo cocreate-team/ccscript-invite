@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["7S5RN9D83N.com.cocreate.CCScript"],
+        "components": [
+          {
+            "/": "/invite",
+            "?": { "token": "?*", "project": "?*" },
+            "comment": "Matches invite links"
+          }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": ["7S5RN9D83N.com.cocreate.CCScript"]
+  }
+}
